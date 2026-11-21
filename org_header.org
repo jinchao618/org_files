@@ -56,6 +56,13 @@
 # #+LATEX_HEADER: \usepackage[off]{svg-extract}
 # #+LATEX_HEADER: \svgsetup{clean=true}
 #+LATEX_HEADER: \hypersetup{hidelinks}
+# Auto-scale images: clamp every \includegraphics to the text width (and page height),
+# keeping aspect ratio, so figures never overflow the page even if :scale is set.
+# A plain \setkeys{Gin}{max width=...} default does NOT clamp images that carry an
+# explicit scale=, so wrap \includegraphics and append the clamp inline on every call.
+#+LATEX_HEADER: \usepackage[export]{adjustbox}
+#+LATEX_HEADER: \let\orgoldincludegraphics\includegraphics
+#+LATEX_HEADER: \renewcommand{\includegraphics}[2][]{\orgoldincludegraphics[#1, max width=\linewidth, max totalheight=0.85\textheight, keepaspectratio]{#2}}
 
 #+begin_src latex-macros
   \newcommand{\vect}[1]{\boldsymbol{#1}}
