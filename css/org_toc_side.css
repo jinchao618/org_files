@@ -3071,6 +3071,13 @@ img {
 mjx-container     /* MathJax 3 */
 { text-align: left!important; }
 
+/* Display equations outside a list are not inside <p>/<ul>, so they spanned the
+   full #content width and the (n) tag landed at the far right edge. Cap them to
+   the same 900px text column so the tag lines up with the text frame. */
+#content mjx-container[display="true"] {
+    max-width: 900px;
+}
+
 h1,h2,h3,h4,h5,h6 {
     color: #A5573E;
     line-height: 1em;
