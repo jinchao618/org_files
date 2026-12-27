@@ -48,6 +48,11 @@
 #+LATEX_HEADER: \usepackage{amsmath,amssymb,amsthm,mathrsfs,textcomp,mathtools}
 #+LATEX_HEADER: \usepackage{titlesec}
 #+LATEX_HEADER: \usepackage[dvipsnames]{xcolor}
+#+LATEX_HEADER: \definecolor{lightgreen}{HTML}{90EE90}
+#+LATEX_HEADER: \definecolor{lightblue}{HTML}{ADD8E6}
+#+LATEX_HEADER: \definecolor{limegreen}{HTML}{32CD32}
+#+LATEX_HEADER: \setlength{\emergencystretch}{3em}
+#+LATEX_HEADER: \hbadness=10000
 #+LATEX_HEADER: \usepackage{soul}
 #+LATEX_HEADER: \usepackage{minted}
 #+LATEX_HEADER: \usepackage{relsize}
