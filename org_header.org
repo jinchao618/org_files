@@ -53,6 +53,7 @@
 #+LATEX_HEADER: \definecolor{limegreen}{HTML}{32CD32}
 #+LATEX_HEADER: \setlength{\emergencystretch}{3em}
 #+LATEX_HEADER: \hbadness=10000
+#+LATEX_HEADER: \hfuzz=15pt
 #+LATEX_HEADER: \usepackage{soul}
 #+LATEX_HEADER: \usepackage{minted}
 #+LATEX_HEADER: \usepackage{relsize}
